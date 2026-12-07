@@ -35,7 +35,7 @@ e gráfico histórico interativo.
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/murilobraitt/conversor-de-moedas.git
    
 2. Acesse a pasta do projeto:
    ```bash
