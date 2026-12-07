@@ -3,7 +3,7 @@
 Aplicação web full-stack para conversão de moedas e criptoativos com cotações atualizadas em tempo real, variação diária, máximas/mínimas 
 e gráfico histórico interativo.
 
-🔗 **Acesse o projeto no ar:** [Conversor de Moedas (Render)](https://vscode-zrg8.onrender.com])
+🔗 **Acesse o projeto no ar:** [Conversor de Moedas (Render)](https://vscode-zrg8.onrender.com)
 
 
 ## ✨ Funcionalidades
